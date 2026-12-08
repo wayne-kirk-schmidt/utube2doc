@@ -103,10 +103,14 @@ python bin/utube2doc.py --validate etc/pycontract.yml
 python bin/utube2doc.py --explain all -f markdown > SCRIPT.md
 ```
 
-Run validation from the repository root. Only execute trusted QA YAML (it contains executable commands). See [validation](validation/README.md), [technical reference](SCRIPT.md) and [engineering contract](pythoncontract.md). Version 1.0.0 is a packaging release; full contract certification remains outstanding.
+Run validation from the repository root. Only execute trusted QA YAML (it contains executable commands). 
+
+See [validation](validation/README.md), [technical reference](SCRIPT.md) and [engineering contract](pythoncontract.md). 
+Version 1.0.0 is a packaging release; full contract certification remains outstanding.
 
 ## License and support
 
 Application: [Apache 2.0](LICENSE). Third-party libraries and downloaded models retain their own licenses; verify individual model terms before redistribution or commercial use. Models and media are not bundled. See [third-party notes](THIRD_PARTY.md).
 
-Wayne Kirk Schmidt — [LinkedIn](https://www.linkedin.com/in/waynekirkschmidt) — wayne.kirk.schmidt@gmail.com. Best-effort support.
+Wayne Kirk Schmidt — [LinkedIn](https://www.linkedin.com/in/waynekirkschmidt) — wayne.kirk.schmidt@gmail.com. 
+Best-effort support.
