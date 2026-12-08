@@ -6,7 +6,13 @@
 
 ## Getting started
 
-Python 3.11 recommended. Install FFmpeg for audio extraction and YouTube merging; ensure `ffmpeg` is on PATH. On macOS: `brew install ffmpeg`; Ubuntu/Debian: `sudo apt install ffmpeg`; Windows: `winget install Gyan.FFmpeg` (reopen terminal afterwards). Windows installation is not yet validated.
+Python 3.11 recommended. Install FFmpeg for audio extraction and YouTube merging; ensure `ffmpeg` is on PATH. 
+
++ On macOS: `brew install ffmpeg`;
++ Ubuntu/Debian: `sudo apt install ffmpeg`;
++ Windows: `winget install Gyan.FFmpeg` (reopen terminal afterwards).
+
+NOTE: Windows installation is not yet validated.
 
 ```bash
 python3 -m venv .venv
