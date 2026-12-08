@@ -1,0 +1,224 @@
+contract:
+  name: Python Engineering Contract
+  version: 1.0.0
+tests:
+- id: T001
+  name: Help
+  command:
+  - '{python}'
+  - '{script}'
+  - --help
+  expected:
+    exit_code: 0
+    stdout_contains: 'usage:'
+  timeout: 60
+  required: true
+- id: T002
+  name: Explain
+  command:
+  - '{python}'
+  - '{script}'
+  - --explain
+  expected:
+    exit_code: 0
+    stdout_contains: Explanation
+  timeout: 60
+  required: true
+- id: T003
+  name: Function
+  command:
+  - '{python}'
+  - '{script}'
+  - --explain
+  - main
+  expected:
+    exit_code: 0
+    stdout_contains: Rationale
+  timeout: 60
+  required: true
+- id: T004
+  name: All
+  command:
+  - '{python}'
+  - '{script}'
+  - --explain
+  - all
+  expected:
+    exit_code: 0
+    stdout_contains: '## main'
+  timeout: 60
+  required: true
+- id: T005
+  name: Unknown function
+  command:
+  - '{python}'
+  - '{script}'
+  - --explain
+  - not_a_function
+  expected:
+    exit_code: 1
+    stderr_contains: Unknown function
+  timeout: 60
+  required: true
+- id: T006
+  name: Version
+  command:
+  - '{python}'
+  - '{script}'
+  - --version
+  expected:
+    exit_code: 0
+    stdout_contains: 0.9.0
+  timeout: 60
+  required: true
+- id: T007
+  name: Compile
+  command:
+  - '{python}'
+  - -m
+  - py_compile
+  - '{script}'
+  expected:
+    exit_code: 0
+  timeout: 60
+  required: true
+- id: T008
+  name: Ruff format
+  command:
+  - ruff
+  - format
+  - --check
+  - '{script}'
+  expected:
+    exit_code: 0
+  timeout: 60
+  required: true
+- id: T009
+  name: Ruff lint
+  command:
+  - ruff
+  - check
+  - '{script}'
+  expected:
+    exit_code: 0
+  timeout: 60
+  required: true
+- id: T010
+  name: Pylint
+  command:
+  - pylint
+  - '{script}'
+  expected:
+    exit_code: 0
+  timeout: 60
+  required: true
+- id: T011
+  name: Mypy
+  command:
+  - mypy
+  - --strict
+  - '{script}'
+  expected:
+    exit_code: 0
+  timeout: 60
+  required: true
+- id: T012
+  name: Bandit
+  command:
+  - bandit
+  - '{script}'
+  expected:
+    exit_code: 0
+  timeout: 60
+  required: true
+- id: T013
+  name: Functional tests
+  command:
+  - '{python}'
+  - -m
+  - pytest
+  - -q
+  expected:
+    exit_code: 0
+  timeout: 60
+  required: true
+- id: T014
+  name: Coverage
+  command:
+  - '{python}'
+  - -m
+  - coverage
+  - run
+  - -m
+  - pytest
+  - -q
+  expected:
+    exit_code: 0
+  timeout: 60
+  required: true
+- id: T015
+  name: Coverage threshold
+  command:
+  - '{python}'
+  - -m
+  - coverage
+  - report
+  - --fail-under=90
+  expected:
+    exit_code: 0
+  timeout: 60
+  required: true
+- id: LOG001
+  name: Verbosity and independent persistent logging
+  command:
+  - '{python}'
+  - -m
+  - pytest
+  - -q
+  - tests/test_video.py
+  - -k
+  - test_logging
+  expected:
+    exit_code: 0
+  timeout: 60
+  required: true
+- id: OUT001
+  name: Structured output filesystem regression
+  command:
+  - '{python}'
+  - -m
+  - pytest
+  - -q
+  - tests/test_video.py
+  - -k
+  - test_processing
+  expected:
+    exit_code: 0
+  timeout: 60
+  required: true
+- id: FILTER001
+  name: test_white_filter
+  command:
+  - '{python}'
+  - -m
+  - pytest
+  - -q
+  - -k
+  - test_white_filter
+  expected:
+    exit_code: 0
+  timeout: 60
+  required: true
+- id: TRANS001
+  name: test_translation_mock
+  command:
+  - '{python}'
+  - -m
+  - pytest
+  - -q
+  - -k
+  - test_translation_mock
+  expected:
+    exit_code: 0
+  timeout: 60
+  required: true

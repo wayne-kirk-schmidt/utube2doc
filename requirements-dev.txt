@@ -1,0 +1,9 @@
+-r requirements.txt
+pytest>=8
+coverage>=7
+ruff
+pylint
+mypy
+bandit
+types-PyYAML
+pypdf

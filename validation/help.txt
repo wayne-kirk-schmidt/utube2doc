@@ -1,0 +1,30 @@
+usage: utube2doc.py [-h] [-c CONFIG] [-v {0,1,2,3,4,5,6,7,8,9}] [-o OUTPUT]
+                    [-f {text,markdown}] [--explain [EXPLAIN]] [--version]
+                    [--validate VALIDATE] [-i INPUT | -u URL] [-s SNAPSHOT]
+                    [-d DIFFERENCE] [-w WHITE_BACKGROUND] [-t] [-m MODEL]
+                    [-l LANGUAGE] [-T SRC_LANG DST_LANG]
+
+Transform video into structured documentation
+
+options:
+  -h, --help            show this help message and exit
+  -c, --config CONFIG
+  -v, --verbosity {0,1,2,3,4,5,6,7,8,9}
+  -o, --output OUTPUT
+  -f, --format {text,markdown}
+  --explain [EXPLAIN]
+  --version             show program's version number and exit
+  --validate VALIDATE
+  -i, --input INPUT
+  -u, --url URL
+  -s, --snapshot SNAPSHOT
+  -d, --difference DIFFERENCE
+  -w, --white-background WHITE_BACKGROUND
+                        Minimum near-white pixel coverage (0-100 percent; 0
+                        disables filtering)
+  -t, --transcript
+  -m, --model MODEL
+  -l, --language LANGUAGE
+  -T, --translate SRC_LANG DST_LANG
+                        Translate locally using Argos Translate; implies
+                        transcription

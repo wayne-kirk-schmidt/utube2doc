@@ -1,0 +1,21 @@
+[project]
+name = "utube2doc"
+version = "1.0.0"
+requires-python = ">=3.11"
+dependencies = ["PyYAML>=6,<7", "opencv-python-headless>=4.8,<5", "scikit-image>=0.22,<1", "reportlab>=4,<5", "yt-dlp"]
+[tool.ruff]
+line-length = 79
+target-version = "py311"
+[tool.ruff.lint]
+select = ["E", "F", "I", "C90"]
+[tool.ruff.lint.mccabe]
+max-complexity = 10
+[tool.mypy]
+strict = true
+[tool.pylint.format]
+max-line-length = 79
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+[tool.coverage.run]
+branch = true
+source = ["bin"]
